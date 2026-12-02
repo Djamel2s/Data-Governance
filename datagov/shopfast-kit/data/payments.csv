@@ -55,7 +55,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 900054,700058,2026-03-08,bank_transfer,139.04,EUR,7907,captured
 900055,700059,2025-01-17,card,65.76,EUR,4261,captured
 900056,700060,2025-03-12,card,29.78,EUR,1884,captured
-900057,700061,2026-06-24,card,343.41,EUR,5347,captured
 900058,700062,2026-01-20,card,293.22,EUR,,captured
 900059,700063,2026-08-11,paypal,131.52,EUR,,refunded
 900060,700064,2026-02-19,card,99.09,EUR,,captured
@@ -151,7 +150,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 900150,700156,2025-06-12,card,293.76,EUR,7549,captured
 900151,700157,2025-11-03,paypal,33.88,EUR,3848,captured
 900152,700158,2026-08-21,card,20.93,EUR,,captured
-900153,700159,2026-10-16,card,140.32,EUR,3909,captured
 900154,700160,2026-02-18,apple_pay,485.23,EUR,,captured
 900155,700161,2025-11-05,apple_pay,86.67,EUR,,captured
 900156,700162,2025-10-23,card,386.83,EUR,7680,captured
@@ -1477,7 +1475,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 901476,701566,2026-08-21,card,29.59,EUR,6678,refunded
 901477,701567,2025-06-10,card,336.12,EUR,7925,refunded
 901478,701568,2026-10-24,bank_transfer,125.37,EUR,,captured
-901479,701569,2025-04-20,apple_pay,168.3,EUR,,captured
 901480,701570,2025-07-13,card,228.06,EUR,5580,captured
 901481,701571,2025-01-12,card,184.31,EUR,6793,captured
 901482,701572,2025-09-04,card,188.42,EUR,2383,captured
@@ -2527,7 +2524,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 902526,702676,2025-07-25,card,108.44,EUR,,captured
 902527,702677,2025-07-15,apple_pay,188.42,EUR,9837,captured
 902528,702678,2025-06-11,card,139.04,EUR,1480,captured
-902529,702679,2026-10-21,paypal,736.1,EUR,7568,refunded
 902530,702680,2026-03-05,card,178.15,EUR,3222,refunded
 902531,702681,2025-05-23,bank_transfer,265.99,EUR,7657,captured
 902532,702682,2026-03-25,card,511.83,EUR,,captured
@@ -2616,7 +2612,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 902615,702770,2025-07-12,card,719.87,EUR,1162,captured
 902616,702771,2025-10-06,card,200.25,EUR,8769,captured
 902617,702772,2026-10-26,card,51.49,EUR,1476,captured
-902618,702773,2025-03-04,card,54.5,EUR,,captured
 902619,702774,2026-03-13,card,99.09,EUR,,captured
 902620,702775,2025-11-04,paypal,416.82,EUR,5025,captured
 902621,702776,2025-02-15,card,244.57,EUR,,captured
@@ -3280,7 +3275,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 903279,703476,2025-10-12,paypal,181.3,EUR,,captured
 903280,703477,2026-04-08,card,187.39,EUR,,refunded
 903281,703478,2026-07-06,paypal,67.39,EUR,2132,captured
-903282,703480,2025-02-16,bank_transfer,224.8,EUR,,captured
 903283,703481,2025-02-06,paypal,29.78,EUR,9436,captured
 903284,703482,2025-04-21,apple_pay,589.63,EUR,,refunded
 903285,703483,2025-02-13,bank_transfer,209.74,EUR,9922,captured
@@ -3527,7 +3521,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 903526,703736,2025-10-26,bank_transfer,243.5,EUR,7733,refunded
 903527,703737,2025-09-15,paypal,200.5,EUR,,captured
 903528,703738,2025-03-05,apple_pay,192.63,EUR,5293,captured
-903529,703739,2025-04-21,card,122.74,EUR,,captured
 903530,703740,2025-12-21,card,572.49,EUR,9161,captured
 903531,703741,2025-09-24,card,29.64,EUR,4178,captured
 903532,703742,2026-02-27,card,311.16,EUR,,captured
@@ -3635,7 +3628,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 903634,703850,2026-05-13,card,20.26,EUR,4727,refunded
 903635,703851,2026-02-21,paypal,153.34,EUR,5573,captured
 903636,703852,2026-05-18,card,171.48,EUR,8129,captured
-903637,703853,2025-09-17,bank_transfer,49.8,EUR,9903,captured
 903638,703854,2026-05-05,card,178.15,EUR,4082,captured
 903639,703855,2026-01-23,paypal,651.29,EUR,,captured
 903640,703856,2025-02-20,paypal,178.15,EUR,,captured
@@ -4715,7 +4707,6 @@ payment_id,order_id,payment_date,method,amount,currency,card_last4,status
 904714,705001,2025-04-18,card,163.5,EUR,1137,captured
 904715,705002,2026-03-08,bank_transfer,165.41,EUR,6439,captured
 904716,705003,2026-07-15,apple_pay,110.71,EUR,,captured
-904717,705004,2026-06-27,card,228.06,EUR,5103,captured
 904718,705005,2026-02-10,card,233.46,EUR,,captured
 904719,705006,2026-10-25,card,54.5,EUR,1740,captured
 904720,705007,2026-04-06,card,33.88,EUR,,captured

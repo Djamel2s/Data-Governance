@@ -1,0 +1,8 @@
+Connect as ana and look at Camille (10423): what can an analyst still learn about her?
+for the 10423 account (Camille), we see: C, c\*\*\*@orange.fr, FR, gold and century 1990
+We don't see her full name or her mail but her attributs can help us to recognizer her so pseudonymisation different from anonymisation
+
+Write 3 lines: when is your export anonymous enough to leave ShopFast?
+An export should leave ShopFast only after direct identifiers are removed, quasi-identifiers are generalised, and groups smaller than k=5 are suppressed.
+K-anonymity alone does not guarantee anonymity; other available information may still make re-identification possible.
+Until that risk is assessed and approved, treat the data as pseudonymised personal data, not anonymous data.

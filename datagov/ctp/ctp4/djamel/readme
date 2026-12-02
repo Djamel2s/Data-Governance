@@ -1,0 +1,13 @@
+What can an analyst still learn from the masked customer view?
+The view still exposes country, loyalty tier, birth decade (the 1990s) and a partially masked email; combinations may permit re-identification.
+Masking and pseudonymisation reduce exposure but do not make the record anonymous.
+
+Write 3 lines: when is your export anonymous enough to leave ShopFast?
+An export should leave ShopFast only after direct identifiers are removed, quasi-identifiers are generalised, and groups smaller than k=5 are suppressed.
+K-anonymity alone does not guarantee anonymity; other available information may still make re-identification possible.
+Until that risk is assessed and approved, treat the data as pseudonymised personal data, not anonymous data.
+
+Presidio precision check (20 findings checked):
+DATE_TIME: 5 of 20 checked detections were true positives (25% precision).
+PERSON: 17 of 20 checked detections were true positives (85% precision).
+DATE_TIME produced many false positives, so entity selection was tuned by column before redaction.
