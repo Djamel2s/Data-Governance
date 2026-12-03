@@ -1,0 +1,8 @@
+kpi,definition_plain_words,formula_from_snapshots,target,owner_who_acts_when_red,value_W43,value_W48,status_RAG,trend_W43_to_W48,action_if_red
+Ownership coverage,Share of models with a named owner,models_with_owner / models_total,95%,CDO,29%,100%,GREEN,29% 43% 71% 86% 100% 100%,
+Documentation coverage,Share of columns with documentation,columns_documented / columns_total,80%,Data stewards,13%,87%,GREEN,13% 26% 48% 68% 81% 87%,
+PII protection,Share of PII columns masked for analysts,pii_columns_masked_for_analysts / pii_columns_total,100%,DPO,0%,100%,GREEN,0% 22% 44% 67% 89% 100%,
+Quality test pass rate,Share of quality tests passing,quality_tests_passing / quality_tests_total,95%,Data platform lead,75%,86%,AMBER,75% 67% 67% 75% 85% 86%,
+Timeliness (gold on time),Share of gold loads delivered on time,gold_loads_on_time / gold_loads_total,98%,Data platform lead,60%,80%,RED,60% 80% 80% 100% 100% 80%,Data platform lead: investigate the missed W48 gold load and restore 5/5 on-time loads by 2026-12-09.
+Access review (90 days),Share of open access grants reviewed in the last 90 days,access_grants_reviewed_last_90d / open_access_grants,100%,CISO,14%,75%,RED,14% 36% 67% 90% 100% 75%,CISO: review the remaining 2 of 8 open grants by 2026-12-09.
+DSAR closed within 30 days,Share of DSARs closed within 30 days,dsar_closed_within_30d / dsar_received,100%,DPO,0%,100%,GREEN,0% - 50% 100% - 100%,

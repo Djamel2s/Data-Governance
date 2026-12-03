@@ -1,0 +1,5 @@
+Keep amount in EUR with two decimal places under contract v1.0.0; do not reinterpret existing values as cents.
+Add amount_cents as an optional integer field in a compatible v1.1.0 contract while keeping amount available.
+Let Finance and all consumers migrate and validate that amount_cents divided by 100 matches amount.
+After every consumer has migrated, deprecate amount and communicate the agreed removal date.
+Remove amount only in v2.0.0 after that date and consumer approval.
